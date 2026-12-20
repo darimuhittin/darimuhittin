@@ -11,9 +11,11 @@ Full Stack Developer with 4+ years of experience building production systems wit
 
 **Stack:** TypeScript, Node.js, NestJS, React, Next.js, React Native, PostgreSQL, Elasticsearch, Redis, BullMQ
 
-**Showcase projects**
-- **Microservices:** [NestJS backend](https://github.com/darimuhittin/nestjs-example) + [BullMQ email service](https://github.com/darimuhittin/bullmq-example)
-- **Ads platform:** [Backend](https://github.com/darimuhittin/ads-platform-case-backend), [Frontend](https://github.com/darimuhittin/ads-platform-case-frontend)
-- **LLM chatbot (Ollama):** [Backend](https://github.com/darimuhittin/llm-chatbot-backend-example), [Frontend](https://github.com/darimuhittin/llm-chatbot-frontend-example)
+**Public projects**
+- **Classified ads platform:** [NestJS + PostgreSQL backend](https://github.com/darimuhittin/ads-platform-case-backend) (JWT auth, TypeORM, Docker) and [Next.js frontend](https://github.com/darimuhittin/ads-platform-case-frontend)
+- **Queue service:** [NestJS microservice with BullMQ and Redis](https://github.com/darimuhittin/bullmq-example)
+- **Voxel engine:** [Minecraft-like game in C++17 and OpenGL](https://github.com/darimuhittin/minecraft-clone)
+
+Most of my professional work is in private repositories.
 
 **Contact:** darimuhittin@gmail.com | [darimuhittin.com](https://darimuhittin.com) | [LinkedIn](https://www.linkedin.com/in/darimuhittin/)
